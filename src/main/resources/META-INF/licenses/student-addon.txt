@@ -1,0 +1,8 @@
+Student addon source notice
+
+The Key Pearl and Freeze behaviors in ALICE were adapted from the
+user-supplied Student addon source.
+
+The supplied project declares the Creative Commons CC0 1.0 Universal public
+domain dedication. See https://creativecommons.org/publicdomain/zero/1.0/
+for the legal code.

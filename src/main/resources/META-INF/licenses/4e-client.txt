@@ -1,0 +1,9 @@
+4E Client attribution
+
+The AnchorMacro, Crystal Legit, Crystal Optimazer, ShieldDisable and TriggerBot
+behaviors in ALICE were adapted from the user-supplied 4e-client.jar by 4E
+Team.
+
+The supplied archive declares the Creative Commons CC0 1.0 Universal public
+domain dedication. See https://creativecommons.org/publicdomain/zero/1.0/
+for the legal code.
